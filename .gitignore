@@ -1,0 +1,23 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Test / cache dirs
+.pytest_cache/
+.mypy_cache/
